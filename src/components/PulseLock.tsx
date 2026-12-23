@@ -1404,5 +1404,4 @@ export function PulseLock() {
         {phase !== "lobby" && (
           <>
             <p className="font-display text-[11px] font-bold tracking-[0.45em] text-primary/80 text-glow-soft">
-              PULSE LOCK
-            </p>
+              PULSE LOCK</p>
