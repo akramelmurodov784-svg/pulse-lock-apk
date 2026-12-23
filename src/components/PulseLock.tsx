@@ -1291,7 +1291,6 @@ export function PulseLock() {
     </div>
   );
 }
-￼Enter         // faint aim line
             ctx.save();
             ctx.setLineDash([3, 7]);
             ctx.strokeStyle = rgba(MAGENTA, 0.22);
