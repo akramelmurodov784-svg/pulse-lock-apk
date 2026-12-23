@@ -1403,5 +1403,4 @@ export function PulseLock() {
       <div className="pointer-events-none absolute inset-x-0 top-0 flex flex-col items-center px-16 pt-[max(1rem,env(safe-area-inset-top))] text-center">
         {phase !== "lobby" && (
           <>
-            <p className="font-display text-[11px] font-bold tracking-[0.45em] text-primary/80 text-glow-soft">
-              PULSE LOCK</p>
+   <p className="font-display text-[11px] font-bold tracking-[0.28em] text-white/70">PULSE LOCK</p>
